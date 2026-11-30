@@ -1,0 +1,51 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'"><title>QualiTrack Collaborateur v0.9</title><style>
+:root{--bg:#f4f5f7;--card:#fff;--tx:#1a1d23;--mu:#6b7280;--bd:#e3e6ea;--ok:#15803d;--okbg:#dcfce7;--ko:#b91c1c;--kobg:#fee2e2;--ac:#FFD100;--on:#111;--obj:#111;--acbg:#fff6bf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101215;--card:#1a1d22;--tx:#eceef1;--mu:#9aa2ad;--bd:#2a2e35;--ok:#4ade80;--okbg:#14301f;--ko:#f87171;--kobg:#3a1717;--ac:#FFD100;--on:#111;--obj:#FFD100;--acbg:#3a3300;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101215;--card:#1a1d22;--tx:#eceef1;--mu:#9aa2ad;--bd:#2a2e35;--ok:#4ade80;--okbg:#14301f;--ko:#f87171;--kobg:#3a1717;--ac:#FFD100;--on:#111;--obj:#FFD100;--acbg:#3a3300;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+.w{max-width:640px;margin:0 auto;padding:12px}
+h1{font-size:18px;margin:4px 0 12px;background:#111;color:#FFD100;padding:12px 14px;border-radius:10px;border-bottom:4px solid #FFD100;letter-spacing:.3px;display:flex;justify-content:space-between;align-items:center}#logo img{height:28px;background:#fff;border-radius:4px;padding:2px}
+textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}
+.sm{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:4px 10px;font:inherit;font-size:12px;margin-top:4px}
+@media print{.nav,#status,.chips{display:none}body{background:#fff}}
+.kiosk .nav,.kiosk #status{display:none}.kiosk .w{max-width:1100px}.kiosk .grid{grid-template-columns:repeat(4,1fr)}
+h2{font-size:14px;margin:0 0 8px}
+.seg{display:flex;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:3px;gap:3px;margin-bottom:10px}
+.seg button{flex:1;border:0;background:none;color:var(--mu);padding:8px 4px;border-radius:8px;font:inherit;font-weight:600}
+.seg button.on{background:var(--ac);color:var(--on)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:10px}
+.ban{padding:10px 12px;border-radius:12px;font-weight:600;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.k{background:var(--card);border:2px solid var(--bd);border-radius:12px;padding:10px;text-align:left;font:inherit;color:var(--tx)}
+.k.sel{outline:3px solid var(--obj)}
+.k.ok{border-color:var(--ok)}.k.ko{border-color:var(--ko)}
+.k b{font-size:13px}.k .v{font-size:24px;font-weight:700;margin:2px 0}
+.k small{color:var(--mu);display:block}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;margin-top:4px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.ko{background:var(--kobg);color:var(--ko)}.badge.na{background:var(--bd);color:var(--mu)}
+.txt-ok{color:var(--ok)}.txt-ko{color:var(--ko)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chips button{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 12px;font:inherit}
+.chips button.on{background:var(--ac);border-color:var(--ac);color:var(--on)}
+svg{width:100%;height:auto;display:block}
+.bar{margin:8px 0}.bar .t{display:flex;justify-content:space-between;font-size:13px}
+.bar .r{height:10px;background:var(--bd);border-radius:6px;overflow:hidden;margin-top:3px}
+.bar .r i{display:block;height:100%;background:var(--ko)}
+label{display:block;font-size:13px;color:var(--mu);margin:10px 0 4px}
+input{width:100%;font:inherit;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}
+.row{display:flex;gap:8px;align-items:center;margin:6px 0}.row span{flex:1}.row input{width:96px;text-align:right}
+.btn{width:100%;border:0;background:var(--ac);color:var(--on);font:inherit;font-weight:700;padding:13px;border-radius:12px;margin-top:12px}
+.btn.s{background:var(--kobg);color:var(--ko);margin-top:8px}
+.m{margin-top:10px;font-weight:600}
+.rec{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--bd);padding:8px 0;font:inherit;color:var(--tx)}
+.rec small{color:var(--mu)}
+.mu{color:var(--mu);font-size:13px}
+
+[hidden]{display:none!important}body{display:flex;height:100vh;overflow:hidden;font-family:Segoe UI,system-ui,sans-serif}aside{width:220px;flex:none;background:white;border-right:1px solid #e3e6ea;padding:24px 14px;display:flex;flex-direction:column;gap:8px}aside button{border:0;background:white;text-align:left;padding:13px;border-radius:8px;font:inherit;cursor:pointer}aside button.on{background:#fff0ae;font-weight:650}aside small{color:#777;margin-top:16px}main{flex:1;min-width:0;overflow:auto;padding:24px 30px 50px}header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}h1{background:none;color:#171717;border:0;padding:0;font-size:27px}#logo img{height:40px;max-width:250px}#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.k{padding:20px;min-height:210px}.k b{font-size:20px}.k .v{font-size:38px}.k small{font-size:14px}.mini{float:right;width:45%;max-height:110px;overflow:hidden}.mini svg{max-height:105px}.ban{background:#151515!important;color:white;padding:20px;font-size:22px}#alerts .card{padding:12px 18px;display:flex;gap:15px;flex-wrap:wrap;align-items:center}#alerts h2{margin:0}#chart svg{max-height:65vh}#pareto svg{max-height:40vh}#inp,#settings{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.card{padding:20px}h2{font-size:18px}button{cursor:pointer}#status{position:fixed;bottom:0;left:220px;right:0;background:white;padding:8px 20px;border-top:1px solid #ddd} @media print{aside,#status,.toolbar{display:none!important}main{overflow:visible;padding:0}body{height:auto;overflow:visible}}body{display:block;overflow:auto}main{max-width:1200px;margin:auto;padding:24px}header{background:#151515;color:white;padding:20px;border-radius:12px}header h1{color:#ffd100;margin:0}header button{background:#333;color:white;border:0;border-radius:8px;padding:10px;font-size:20px}#layout{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}#status{position:static;padding:12px;margin-bottom:15px;border-radius:8px}#settings{display:block}#choices button{flex:1;border-radius:8px;padding:14px}#causes label{display:inline-flex;align-items:center;gap:6px;margin:8px 12px 8px 0}#causes input{width:auto}@media(max-width:800px){#layout{grid-template-columns:1fr}}
+#entry-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+#entry-heading h2,#refreshEntries{margin:0}
+.entry-actions{display:flex;gap:8px}
+#actionsCard{grid-column:1/-1}#actions textarea{margin-top:6px}.answer{display:flex;gap:8px;margin-top:6px}.answer .sm{padding:8px 14px;font-size:13px}
+#site{width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit}</style><body><main><header><div><h1>QualiTrack Collaborateur</h1><span>Saisie qualité · v0.9</span></div><span id="logo"></span><button id="gear" title="Paramètres">⚙</button></header><div id="status"></div><div id="layout"><div class="card"><div id="editmode" class="m" hidden></div><label>Choisissez une VSM</label><div class="chips" id="choices"></div><label>Date (JJ-MM-AAAA)</label><input id="date" placeholder="JJ-MM-AAAA"><label>Taux de qualité du jour (%)</label><input id="rate" inputmode="decimal"><div id="objective" class="m"></div><div id="causebox" hidden><label>Causes de non-qualité (au moins une)</label><div id="causes"></div></div><label>Commentaire facultatif</label><textarea id="comment" rows="3"></textarea><button class="btn" id="submit">Enregistrer</button><button class="sm" id="cancelEdit" hidden>Annuler la modification</button><div id="message" class="m" role="status"></div></div><div class="card"><div id="entry-heading"><h2>Mes saisies</h2><button class="sm" id="refreshEntries">Actualiser</button></div><div id="recent"></div></div><div class="card" id="actionsCard"><h2>Plans d’action du site</h2><p class="mu">Mis en place par le responsable après une saisie sous l’objectif. Indiquez si l’action a bien été mise en place.</p><div id="actions"></div></div></div><div id="settings" hidden class="card"><h2>Paramètres</h2><label>Nom</label><input id="nom"><label>Prénom</label><input id="prenom"><label>Matricule</label><input id="matricule"><label>Dossier réseau</label><input id="destination"><button class="sm" id="folder">Choisir un dossier</button><label for="site">Site de fabrication</label><select id="site"></select><h2 style="margin-top:20px">Logo société</h2><div id="preview"></div><button class="sm" id="import">Importer un logo</button> <button class="sm" id="remove">Supprimer</button><button class="btn" id="store">Enregistrer et tester</button><button class="sm" id="back">Retour</button><div id="settingmsg"></div></div></main><script src="renderer.js"></script></body></html>

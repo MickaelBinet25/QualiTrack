@@ -1,0 +1,47 @@
+{
+  "name": "qualitrack-report",
+  "version": "0.9.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "fr.qualitrack.report",
+    "productName": "QualiTrack Collaborateur",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signtoolOptions": {
+        "publisherName": "BugInfo Studio",
+        "signingHashAlgorithms": [
+          "sha256"
+        ]
+      }
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "renderer.js",
+      "catalog.js",
+      "package.json"
+    ],
+    "portable": {
+      "artifactName": "${productName} ${version} portable.${ext}"
+    },
+    "copyright": "© 2026 BugInfo Studio"
+  },
+  "description": "QualiTrack Collaborateur",
+  "author": "BugInfo Studio"
+}

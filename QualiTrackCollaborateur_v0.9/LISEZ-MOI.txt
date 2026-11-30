@@ -1,0 +1,3 @@
+Version Electron — sources non compilées.
+Sous Windows : tester.cmd (Node.js et Internet requis), puis compiler.cmd pour générer le portable x64.
+Utiliser une copie du dossier réseau pour la recette.

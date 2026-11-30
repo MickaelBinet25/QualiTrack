@@ -1,0 +1,9 @@
+# Seuls les sources des deux logiciels sont versionnés
+/*
+!/.gitignore
+!/README.md
+!/QualiTrackManager_v0.11/
+!/QualiTrackCollaborateur_v0.9/
+node_modules/
+dist/
+.DS_Store

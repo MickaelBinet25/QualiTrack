@@ -1,0 +1,1 @@
+const {contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('qt',Object.fromEntries(['settings','configure','folder','logo','read','write','fullscreen','pdf','publish'].map(n=>[n,(...a)=>ipcRenderer.invoke(n,...a)])));
